@@ -1,5 +1,5 @@
-# Ex.06 Complex Problem: Restaurant Website
-## Date:
+# Ex.05 Complex Problem: Restaurant Website
+## Date:2/12/2026
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -28,8 +28,11 @@ Validate the HTML code.
 Publish the website in Localhost.
 
 ## PROGRAM:
-
-
+[text](home.html)
+[text](menu.html)
+[text](admin.html)
+[text](contact.html)
+[text](style.css)
 ## OUTPUT:
 
 
