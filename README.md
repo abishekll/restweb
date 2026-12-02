@@ -256,6 +256,124 @@ admin.html
 
 </body>
 </html>
+
+style.css
+
+
+
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+
+
+
+header {
+    background-color: brown;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+
+nav {
+    background-color: black;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+
+
+.home {
+    text-align: center;
+    padding: 30px;
+}
+
+
+.content {
+    background-color: white;
+    width: 60%;
+    margin: 30px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+
+
+input, textarea {
+    width: 70%;
+    padding: 10px;
+    border: 1px solid gray;
+}
+
+textarea {
+    height: 80px;
+}
+
+
+
+button {
+    background-color: brown;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    cursor: pointer;
+}
+
+
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+}
+
+
+
+
+.team {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.member {
+    background-color: #fff0e6;
+    width: 200px;
+    padding: 15px;
+    border: 1px solid brown;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.member img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.member h3 {
+    color: brown;
+}
+
+.member p {
+    font-size: 14px;
+}
+
+```
 ## OUTPUT:
 
 ![alt text](<Screenshot 2026-12-02 135601.png>)
