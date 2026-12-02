@@ -28,13 +28,240 @@ Validate the HTML code.
 Publish the website in Localhost.
 
 ## PROGRAM:
-[text](home.html)
-[text](menu.html)
-[text](admin.html)
-[text](contact.html)
-[text](style.css)
+```
+home.html
+<html>
+<head>
+    <title>STAR Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>STAR Restaurant</h1>
+    <p>Welcome to our Restaurant</p>
+</header>
+
+<nav>
+    <a href="home.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="contact.html">Contact</a>
+    <a href="admin.html">Admin</a>
+</nav>
+
+<div class="home">
+    <h2>Welcome to STAR Restaurant</h2>
+    <p>Enjoy delicious food with your family and friends.</p>
+    <p>We serve fresh and tasty food every day.</p>
+
+    <img src="static/restaurant.jpg"
+         width="400" alt="Restaurant">
+
+    <h3>Good Food, Good Mood!</h3>
+</div>
+
+<footer>
+    <p>Copyright © 2026 STAR Restaurant</p>
+</footer>
+
+</body>
+</html>
+
+menu.html
+<html>
+<head>
+    <title>STAR Restaurant Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>STAR Restaurant</h1>
+    <h2>Our Food Menu</h2>
+</header>
+
+<nav>
+    <a href="home.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="contact.html">Contact</a>
+    <a href="admin.html">Admin</a>
+</nav>
+
+<div class="content">
+    <h2>Our Delicious Foods</h2>
+
+    <div class="food">
+        <img src="static/idly.jpg" alt="Idly">
+        <h3>Idly</h3>
+        <p>Price: ₹30</p>
+    </div>
+
+    <div class="food">
+        <img src="static/dosa.jpg" alt="Dosa">
+        <h3>Dosa</h3>
+        <p>Price: ₹50</p>
+    </div>
+    <div class="food">
+        <img src="static/samosa.jpg" alt="samosa">
+        <h3>samosa</h3>
+        <p>Price: ₹15</p>
+    </div>
+
+    <div class="food">
+        <img src="static/poori.jpg" alt="Poori">
+        <h3>Poori</h3>
+        <p>Price: ₹60</p>
+    </div>
+
+    <div class="food">
+        <img src="static/veg.jpg" alt="Veg Meals">
+        <h3>Veg Meals</h3>
+        <p>Price: ₹120</p>
+    </div>
+
+    <div class="food">
+        <img src="static/chicken_biriyani.jpg" alt="Chicken Biryani" width="400">
+        <h3>Chicken Biryani</h3>
+        <p>Price: ₹180</p>
+    </div>
+
+    <div class="food">
+        <img src="static/cold_coffee.jpg" alt="Cold Coffee">
+        <h3>Cold Coffee</h3>
+        <p>Price: ₹70</p>
+    </div>
+    <div class="food">
+        <img src="static/orange_juice.jpg" alt="orange_juice">
+        <h3>orange_juice</h3>
+        <p>Price: ₹50</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Copyright © 2026 STAR Restaurant</p>
+</footer>
+
+</body>
+</html>
+
+contact.html
+<html>
+<head>
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Contact Us</h1>
+</header>
+
+<nav>
+    <a href="home.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="contact.html">Contact</a>
+    <a href="admin.html">Admin</a>
+</nav>
+
+<div class="content">
+    <h2>DETAILS</h2>
+
+    <form>
+        <label>Name:</label><br>
+        <input type="text" placeholder="L.ABISHEK">
+        <br><br>
+
+        <label>EmailID:</label><br>
+        <input type="email ID" placeholder="starrestaruant@gmail.com">
+        <br><br>
+
+        <label>Message:</label><br>
+        <textarea placeholder="3/3222, anna nagar, chennai-26"></textarea>
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <h3>Restaurant Details</h3>
+    <p>Phone: 9876543210</p>
+    <p>Email: STARrestaurant@gmail.com</p>
+    <p>Location: Chennai</p>
+</div>
+
+<footer>
+    <p>Thank You for Visiting!</p>
+</footer>
+
+</body>
+</html>
+
+admin.html
+<html>
+<head>
+    <title>STAR Restaurant - Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>STAR Restaurant</h1>
+    <h2>Admin Panel</h2>
+</header>
+
+<nav>
+    <a href="home.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="contact.html">Contact</a>
+    <a href="admin.html">Admin</a>
+</nav>
+
+<div class="content">
+    <h2>STAR Restaurant Team</h2>
+
+    <div class="team">
+
+        <div class="member">
+            <img src="static/ceo.jpeg" alt="CEO">
+            <h3>CEO</h3>
+            <p>SUNDAR PICHAI</p>
+        </div>
+
+        <div class="member">
+            <img src="static/manager.jpeg" alt="Manager">
+            <h3>Manager</h3>
+            <p>GOKUL</p>
+        </div>
+
+        <div class="member">
+            <img src="static/thala.jpeg" alt="Head Chef">
+            <h3>Head Chef</h3>
+            <p>THALA</p>
+            <p>Head Chef</p>
+        </div>
+
+        <div class="member">
+            <img src="static/guest.jpeg" alt="Celebrity Guest">
+            <h3>Celebrity Guest</h3>
+            <p>THALAPATHY</p>
+            <p>Visited STAR Restaurant</p>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>Copyright © 2026 STAR Restaurant</p>
+</footer>
+
+</body>
+</html>
 ## OUTPUT:
 
+![alt text](<Screenshot 2026-12-02 135601.png>)
+![alt text](<Screenshot 2026-12-02 135615.png>)
+![alt text](<Screenshot 2026-12-02 135626.png>)
+![alt text](<Screenshot 2026-12-02 135639.png>)
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
