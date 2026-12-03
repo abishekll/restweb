@@ -200,7 +200,7 @@ admin.html
 <html>
 <head>
     <title>STAR Restaurant - Admin Panel</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="static/style.css">
 </head>
 <body>
 
@@ -222,15 +222,15 @@ admin.html
     <div class="team">
 
         <div class="member">
-            <img src="static/ceo.jpeg" alt="CEO">
+            <img src="static/ABISHEK.jpeg" alt="CEO">
             <h3>CEO</h3>
-            <p>SUNDAR PICHAI</p>
+            <p>ABISHEK</p>
         </div>
 
         <div class="member">
-            <img src="static/manager.jpeg" alt="Manager">
+            <img src="static/manger.jpeg" alt="Manager">
             <h3>Manager</h3>
-            <p>GOKUL</p>
+            <p>SUNDER PICHAI</p>
         </div>
 
         <div class="member">
@@ -256,6 +256,7 @@ admin.html
 
 </body>
 </html>
+
 
 style.css
 
@@ -379,7 +380,7 @@ footer {
 ![alt text](<Screenshot 2026-12-02 135601.png>)
 ![alt text](<Screenshot 2026-12-02 135615.png>)
 ![alt text](<Screenshot 2026-12-02 135626.png>)
-![alt text](<Screenshot 2026-12-02 135639.png>)
+![alt text](<Screenshot 2026-12-03 190108.png>)
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
